@@ -9,7 +9,7 @@ export function SearchBar({ value, onChange, onClear, className = '' }) {
           fill="none"
           viewBox="0 0 24 24"
           stroke="currentColor"
-          strokeWidth={2.2}
+          strokeWidth={2}
           aria-hidden="true"
         >
           <path
@@ -26,7 +26,7 @@ export function SearchBar({ value, onChange, onClear, className = '' }) {
         onChange={(e) => onChange(e.target.value)}
         placeholder={siteContent.menu.searchPlaceholder}
         aria-label={siteContent.menu.searchAria}
-        className="w-full pl-12 pr-10 py-3 rounded-2xl bg-cream-light border-2 border-charcoal/10 focus:border-ketchup focus:outline-none focus:ring-2 focus:ring-ketchup/20 text-charcoal placeholder-charcoal-muted/60 text-sm sm:text-base font-medium transition-all"
+        className="w-full pl-12 pr-11 py-3 rounded-xl bg-cream-light border border-charcoal/15 focus:border-ketchup focus:outline-none focus:ring-2 focus:ring-ketchup/20 text-charcoal placeholder:text-charcoal-muted/70 text-sm sm:text-base font-medium shadow-xs transition-colors duration-200"
       />
 
       {value && (
@@ -34,14 +34,13 @@ export function SearchBar({ value, onChange, onClear, className = '' }) {
           type="button"
           onClick={onClear}
           aria-label={siteContent.menu.clearSearchAria}
-          className="absolute right-3 p-1 rounded-full text-charcoal-muted hover:text-charcoal hover:bg-charcoal/10 transition-colors"
+          className="absolute right-3 p-1.5 rounded-lg text-charcoal-muted hover:text-charcoal hover:bg-cream transition-colors duration-150 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ketchup"
         >
-          <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M6 18L18 6M6 6l12 12" />
+          <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.2} aria-hidden="true">
+            <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
           </svg>
         </button>
       )}
     </div>
   );
 }
-
